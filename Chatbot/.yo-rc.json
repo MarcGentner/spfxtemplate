@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "Chatbot",
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "Chatbot",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.18.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "chatbot",
+    "libraryId": "a6812bda-73c8-4a76-beef-c85572209434",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionShortDescription": "Chatbot description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false
+  }
+}
